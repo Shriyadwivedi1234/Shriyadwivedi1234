@@ -72,25 +72,11 @@ Git • GitHub • VS Code • Postman • Figma • Docker
 ![](https://github-readme-stats.vercel.app/api/top-langs/?username=Shriyadwivedi1234\&layout=compact\&theme=tokyonight)
 
 
-## 📚 Currently Learning
-
-* Large Language Models (LLMs)
-* Agentic AI
-* LangGraph
-* LangChain
-* Retrieval-Augmented Generation (RAG)
-* Model Context Protocol (MCP)
-* AI System Design
-* Production AI Engineering
-* Docker & Kubernetes
-* Vector Databases
-
-
 ## 🤝 Connect With Me
 
 * 💼 LinkedIn: https://linkedin.com/in/YOUR_LINKEDIN
 * 🌐 Portfolio: https://YOUR_PORTFOLIO
-* 📧 Email: YOUR_EMAIL
+* 📧 Email: shriyadwivedi29@gmail.com
 
 
 ## 💬 Quote

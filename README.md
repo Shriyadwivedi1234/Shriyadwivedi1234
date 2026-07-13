@@ -1,17 +1,6 @@
 # Hi there 👋, I'm Shriya Dwivedi
 
-### AI Engineer | Computer Engineering Graduate | Machine Learning & Full Stack Developer
-
-💡 Passionate about building AI-powered applications, intelligent agents, and scalable software solutions.
-
-## About Me
-
-* 🎓 Computer Engineering Graduate
-* 🤖 Currently learning **LLMs, Agentic AI, RAG, LangGraph, LangChain, MCP, and AI Production Systems**
-* 💻 Strong interest in Artificial Intelligence, Machine Learning, Backend Development, and Full Stack Engineering
-* 🌱 Currently building real-world AI projects every day
-* 📚 Always exploring new technologies and solving challenging problems
-* 🎯 Goal: Become an AI Engineer building production-grade intelligent systems
+### AI Engineer | Computer Engineering Graduate | Full Stack Developer
 
 ## 🛠 Tech Stack
 

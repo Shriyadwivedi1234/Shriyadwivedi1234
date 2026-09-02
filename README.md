@@ -1,6 +1,6 @@
 # Hi there 👋, I'm Shriya Dwivedi
 
-### AI Engineer | Computer Engineering Graduate | Full Stack Developer
+### Computer Engineer | Full Stack Developer
 
 ## 🛠 Tech Stack
 
@@ -10,22 +10,6 @@
 ![Java](https://img.shields.io/badge/Java-E76F00?style=for-the-badge\&logo=openjdk\&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge\&logo=javascript\&logoColor=black)
 ![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge\&logo=postgresql\&logoColor=white)
-
-### AI & Machine Learning
-
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge\&logo=tensorflow\&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge\&logo=opencv\&logoColor=white)
-![Scikit Learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge\&logo=scikitlearn\&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge\&logo=pandas\&logoColor=white)
-![NumPy](https://img.shields.io/badge/Numpy-013243?style=for-the-badge\&logo=numpy\&logoColor=white)
-
-### AI Engineering
-
-![LangChain](https://img.shields.io/badge/LangChain-000000?style=for-the-badge)
-![LangGraph](https://img.shields.io/badge/LangGraph-0F172A?style=for-the-badge)
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge\&logo=openai\&logoColor=white)
-![RAG](https://img.shields.io/badge/RAG-2563EB?style=for-the-badge)
-![MCP](https://img.shields.io/badge/MCP-111827?style=for-the-badge)
 
 ### Web Development
 
@@ -40,12 +24,22 @@
 ![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge\&logo=mongodb\&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge\&logo=postgresql\&logoColor=white)
 
+### AI Engineering
+
+![LangChain](https://img.shields.io/badge/LangChain-000000?style=for-the-badge)
+![LangGraph](https://img.shields.io/badge/LangGraph-0F172A?style=for-the-badge)
+![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge\&logo=openai\&logoColor=white)
+![RAG](https://img.shields.io/badge/RAG-2563EB?style=for-the-badge)
+![MCP](https://img.shields.io/badge/MCP-111827?style=for-the-badge)
+
 ### Tools
 
 Git • GitHub • VS Code • Postman • Figma • Docker
 
 
 # 🚀 Featured Projects
+👩‍💻 **Herbixe**
+> NextJs + PostgreSQL Full Stack Ecommerce Website.
 
 🧠 **Blood Cancer Cell Detection**
 > CNN-based leukemia detection system with multiple ML model comparisons.
@@ -55,9 +49,6 @@ Git • GitHub • VS Code • Postman • Figma • Docker
 
 🤖 **AI Desktop Assistant**
 > Intelligent desktop assistant powered by LLMs.
-
-🍽 **Restaurant Hunt**
-> Flask + MongoDB restaurant discovery platform.
 
 🌍 **Language Translator**
 > Python desktop application built using Tkinter.

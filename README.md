@@ -64,8 +64,7 @@ Git • GitHub • VS Code • Postman • Figma • Docker
 
 ## 🤝 Connect With Me
 
-* 💼 LinkedIn: https://linkedin.com/in/YOUR_LINKEDIN
-* 🌐 Portfolio: https://YOUR_PORTFOLIO
+* 💼 LinkedIn: https://www.linkedin.com/in/shriya-dwivedi-b81084298
 * 📧 Email: shriyadwivedi29@gmail.com
 
 
